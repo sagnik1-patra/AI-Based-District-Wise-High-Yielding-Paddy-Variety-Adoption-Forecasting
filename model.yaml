@@ -1,0 +1,80 @@
+project_name: AI-Based District-Wise High-Yielding Paddy Variety Adoption Forecasting
+model_type: Artificial Neural Network
+problem_type: Regression and Time Series Forecasting
+dataset:
+  filename: PercentageofAreaUnderHYVofPaddytoTotalCropped.csv
+  start_year: 1976
+  end_year: 2022
+  district_count: 22
+  usable_samples: 672
+architecture:
+  input_features: 27
+  hidden_layers:
+  - 128
+  - 64
+  - 32
+  - 16
+  hidden_activation: relu
+  output_activation: sigmoid
+  dropout_rates:
+  - 0.2
+  - 0.15
+  output_units: 1
+training:
+  optimizer: Adam
+  learning_rate: 0.001
+  maximum_epochs: 300
+  actual_epochs: 26
+  batch_size: 16
+  loss_function: mean_squared_error
+  early_stopping_patience: 25
+  random_seed: 42
+data_split:
+  training_end_year: 2014
+  validation_start_year: 2015
+  validation_end_year: 2018
+  testing_start_year: 2019
+  testing_end_year: 2022
+  training_samples: 496
+  validation_samples: 88
+  testing_samples: 88
+forecasting:
+  start_year: 2023
+  end_year: 2030
+  method: Recursive forecasting
+  minimum_percentage: 0
+  maximum_percentage: 100
+features:
+- District
+- Year
+- Lag_1
+- Lag_2
+- Lag_3
+- Rolling_Mean_3
+- Rolling_Std_3
+- Previous_Growth
+evaluation:
+  training:
+    MAE: 3.085963350726712
+    MSE: 33.40085804794626
+    RMSE: 5.779347545177246
+    R2_Score: -0.15708402335506322
+    Accuracy_Within_5_Percentage_Points: 90.32258064516128
+  validation:
+    MAE: 0.9235031509399415
+    MSE: 20.0025536832491
+    RMSE: 4.47242145635327
+    R2_Score: -0.00991718875748604
+    Accuracy_Within_5_Percentage_Points: 98.86363636363636
+  testing:
+    MAE: 1.407204194502397
+    MSE: 42.16558434263888
+    RMSE: 6.493503241135626
+    R2_Score: -0.03622248679659368
+    Accuracy_Within_5_Percentage_Points: 97.72727272727273
+  persistence_baseline:
+    MAE: 0.5568181818181818
+    MSE: 20.170454545454547
+    RMSE: 4.49115291940216
+    R2_Score: 0.5043095241117557
+    Accuracy_Within_5_Percentage_Points: 98.86363636363636

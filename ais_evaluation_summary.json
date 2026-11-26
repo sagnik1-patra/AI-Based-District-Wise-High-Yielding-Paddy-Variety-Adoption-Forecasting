@@ -1,0 +1,54 @@
+{
+    "Project": "AIS-Based HYV Paddy Adoption Forecasting",
+    "Algorithm": "Artificial Immune System - Clonal Selection",
+    "Best_Parameters": {
+        "neurons_1": 56,
+        "neurons_2": 115,
+        "neurons_3": 26,
+        "learning_rate": 0.00014574860851313863,
+        "dropout_rate": 0.13702133654825058,
+        "batch_size": 32,
+        "l2_regularization": 0.00030962425880136276
+    },
+    "Best_Validation_RMSE": 4.444201288918806,
+    "Best_Affinity": 0.18368167283517092,
+    "Training_Metrics": {
+        "MAE": 1.7485316614950854,
+        "MSE": 11.994039274657684,
+        "RMSE": 3.4632411516753616,
+        "R2_Score": 0.5844983622792621,
+        "Accuracy": 93.54838709677419
+    },
+    "Validation_Metrics": {
+        "MAE": 0.8285765769264916,
+        "MSE": 19.868385392156362,
+        "RMSE": 4.457396705719199,
+        "R2_Score": -0.0031431105319519315,
+        "Accuracy": 98.86363636363636
+    },
+    "Testing_Metrics": {
+        "MAE": 1.3962589610706677,
+        "MSE": 42.11785980186489,
+        "RMSE": 6.48982740925095,
+        "R2_Score": -0.035049652526820685,
+        "Accuracy": 97.72727272727273
+    },
+    "Persistence_Baseline": {
+        "MAE": 0.5568181818181818,
+        "MSE": 20.170454545454547,
+        "RMSE": 4.49115291940216,
+        "R2_Score": 0.5043095241117557,
+        "Accuracy": 98.86363636363636
+    },
+    "Accuracy_Definition": "Percentage of predictions within 5 percentage points",
+    "Training_Samples": 496,
+    "Validation_Samples": 88,
+    "Testing_Samples": 88,
+    "Forecast_Start_Year": 2023,
+    "Forecast_End_Year": 2030,
+    "Forecast_Records": 176,
+    "Forecast_Districts": 22,
+    "Skipped_Districts": [],
+    "Execution_Time_Seconds": 1426.7594678401947,
+    "Forecast_Status": "Model estimates, not verified observations"
+}

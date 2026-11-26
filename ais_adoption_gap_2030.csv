@@ -1,0 +1,23 @@
+District,Year,Predicted_HYV_Percentage,Adoption_Gap,Adoption_Category,Model
+Sangrur,2030,99.9538,0.0462,Very High,AIS-Optimized ANN
+Ferozepur,2030,99.9558,0.0442,Very High,AIS-Optimized ANN
+Fazilka,2030,99.956,0.044,Very High,AIS-Optimized ANN
+Pathankot,2030,99.956,0.044,Very High,AIS-Optimized ANN
+Barnala,2030,99.9599,0.0401,Very High,AIS-Optimized ANN
+SBS Nagar,2030,99.9626,0.0374,Very High,AIS-Optimized ANN
+Faridkot,2030,99.9628,0.0372,Very High,AIS-Optimized ANN
+Amritsar,2030,99.9631,0.0369,Very High,AIS-Optimized ANN
+Sri Muktsar Sahib,2030,99.9637,0.0363,Very High,AIS-Optimized ANN
+Bathinda,2030,99.966,0.034,Very High,AIS-Optimized ANN
+SAS Nagar,2030,99.9668,0.0332,Very High,AIS-Optimized ANN
+Mansa,2030,99.9669,0.0331,Very High,AIS-Optimized ANN
+Gurdaspur,2030,99.9683,0.0317,Very High,AIS-Optimized ANN
+Jalandhar,2030,99.9688,0.0312,Very High,AIS-Optimized ANN
+Moga,2030,99.9709,0.0291,Very High,AIS-Optimized ANN
+Patiala,2030,99.972,0.028,Very High,AIS-Optimized ANN
+Hoshiarpur,2030,99.9728,0.0272,Very High,AIS-Optimized ANN
+Fatehgarh Sahib,2030,99.9729,0.0271,Very High,AIS-Optimized ANN
+Tarn Taran,2030,99.9755,0.0245,Very High,AIS-Optimized ANN
+Rupnagar,2030,99.9758,0.0242,Very High,AIS-Optimized ANN
+Ludhiana,2030,99.9793,0.0207,Very High,AIS-Optimized ANN
+Kapurthala,2030,99.9794,0.0206,Very High,AIS-Optimized ANN

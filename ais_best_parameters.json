@@ -1,0 +1,9 @@
+{
+    "neurons_1": 56,
+    "neurons_2": 115,
+    "neurons_3": 26,
+    "learning_rate": 0.00014574860851313863,
+    "dropout_rate": 0.13702133654825058,
+    "batch_size": 32,
+    "l2_regularization": 0.00030962425880136276
+}

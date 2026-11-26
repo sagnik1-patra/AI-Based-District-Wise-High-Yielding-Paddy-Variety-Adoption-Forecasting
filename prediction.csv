@@ -1,0 +1,177 @@
+District,Year,Predicted_HYV_Percentage,Adoption_Gap,Adoption_Category
+Amritsar,2023,99.8886,0.1114,Very High
+Amritsar,2024,99.9074,0.0926,Very High
+Amritsar,2025,99.9223,0.0777,Very High
+Amritsar,2026,99.9373,0.0627,Very High
+Amritsar,2027,99.9492,0.0508,Very High
+Amritsar,2028,99.9589,0.0411,Very High
+Amritsar,2029,99.9667,0.0333,Very High
+Amritsar,2030,99.973,0.027,Very High
+Barnala,2023,99.869,0.131,Very High
+Barnala,2024,99.8884,0.1116,Very High
+Barnala,2025,99.903,0.097,Very High
+Barnala,2026,99.9196,0.0804,Very High
+Barnala,2027,99.9339,0.0661,Very High
+Barnala,2028,99.9461,0.0539,Very High
+Barnala,2029,99.9561,0.0439,Very High
+Barnala,2030,99.9643,0.0357,Very High
+Bathinda,2023,99.8046,0.1954,Very High
+Bathinda,2024,99.8293,0.1707,Very High
+Bathinda,2025,99.9093,0.0907,Very High
+Bathinda,2026,99.9466,0.0534,Very High
+Bathinda,2027,99.9574,0.0426,Very High
+Bathinda,2028,99.9661,0.0339,Very High
+Bathinda,2029,99.9726,0.0274,Very High
+Bathinda,2030,99.9778,0.0222,Very High
+Faridkot,2023,99.8791,0.1209,Very High
+Faridkot,2024,99.8968,0.1032,Very High
+Faridkot,2025,99.912,0.088,Very High
+Faridkot,2026,99.927,0.073,Very High
+Faridkot,2027,99.9403,0.0597,Very High
+Faridkot,2028,99.9512,0.0488,Very High
+Faridkot,2029,99.9602,0.0398,Very High
+Faridkot,2030,99.9674,0.0326,Very High
+Fatehgarh Sahib,2023,99.9502,0.0498,Very High
+Fatehgarh Sahib,2024,99.9591,0.0409,Very High
+Fatehgarh Sahib,2025,99.9662,0.0338,Very High
+Fatehgarh Sahib,2026,99.9724,0.0276,Very High
+Fatehgarh Sahib,2027,99.9775,0.0225,Very High
+Fatehgarh Sahib,2028,99.9817,0.0183,Very High
+Fatehgarh Sahib,2029,99.9851,0.0149,Very High
+Fatehgarh Sahib,2030,99.9878,0.0122,Very High
+Fazilka,2023,100.0,0.0,Very High
+Fazilka,2024,100.0,0.0,Very High
+Fazilka,2025,99.9997,0.0003,Very High
+Fazilka,2026,99.9243,0.0757,Very High
+Fazilka,2027,99.9379,0.0621,Very High
+Fazilka,2028,99.9485,0.0515,Very High
+Fazilka,2029,99.9585,0.0415,Very High
+Fazilka,2030,99.9664,0.0336,Very High
+Ferozepur,2023,99.9103,0.0897,Very High
+Ferozepur,2024,99.926,0.074,Very High
+Ferozepur,2025,99.9385,0.0615,Very High
+Ferozepur,2026,99.9503,0.0497,Very High
+Ferozepur,2027,99.9597,0.0403,Very High
+Ferozepur,2028,99.9673,0.0327,Very High
+Ferozepur,2029,99.9735,0.0265,Very High
+Ferozepur,2030,99.9785,0.0215,Very High
+Gurdaspur,2023,99.7971,0.2029,Very High
+Gurdaspur,2024,99.8303,0.1697,Very High
+Gurdaspur,2025,99.8545,0.1455,Very High
+Gurdaspur,2026,99.881,0.119,Very High
+Gurdaspur,2027,99.9034,0.0966,Very High
+Gurdaspur,2028,99.9216,0.0784,Very High
+Gurdaspur,2029,99.9364,0.0636,Very High
+Gurdaspur,2030,99.9483,0.0517,Very High
+Hoshiarpur,2023,99.8374,0.1626,Very High
+Hoshiarpur,2024,99.8542,0.1458,Very High
+Hoshiarpur,2025,99.9015,0.0985,Very High
+Hoshiarpur,2026,99.9307,0.0693,Very High
+Hoshiarpur,2027,99.9441,0.0559,Very High
+Hoshiarpur,2028,99.9551,0.0449,Very High
+Hoshiarpur,2029,99.9636,0.0364,Very High
+Hoshiarpur,2030,99.9705,0.0295,Very High
+Jalandhar,2023,99.92,0.08,Very High
+Jalandhar,2024,99.9336,0.0664,Very High
+Jalandhar,2025,99.9447,0.0553,Very High
+Jalandhar,2026,99.9549,0.0451,Very High
+Jalandhar,2027,99.9632,0.0368,Very High
+Jalandhar,2028,99.97,0.03,Very High
+Jalandhar,2029,99.9756,0.0244,Very High
+Jalandhar,2030,99.9801,0.0199,Very High
+Kapurthala,2023,99.8588,0.1412,Very High
+Kapurthala,2024,99.8801,0.1199,Very High
+Kapurthala,2025,99.8963,0.1037,Very High
+Kapurthala,2026,99.9144,0.0856,Very High
+Kapurthala,2027,99.9299,0.0701,Very High
+Kapurthala,2028,99.9427,0.0573,Very High
+Kapurthala,2029,99.9532,0.0468,Very High
+Kapurthala,2030,99.9617,0.0383,Very High
+Ludhiana,2023,99.8599,0.1401,Very High
+Ludhiana,2024,99.9004,0.0996,Very High
+Ludhiana,2025,99.9158,0.0842,Very High
+Ludhiana,2026,99.9316,0.0684,Very High
+Ludhiana,2027,99.9447,0.0553,Very High
+Ludhiana,2028,99.9552,0.0448,Very High
+Ludhiana,2029,99.9637,0.0363,Very High
+Ludhiana,2030,99.9705,0.0295,Very High
+Mansa,2023,99.6036,0.3964,Very High
+Mansa,2024,99.6195,0.3805,Very High
+Mansa,2025,99.8296,0.1704,Very High
+Mansa,2026,99.9087,0.0913,Very High
+Mansa,2027,99.9288,0.0712,Very High
+Mansa,2028,99.9449,0.0551,Very High
+Mansa,2029,99.9557,0.0443,Very High
+Mansa,2030,99.964,0.036,Very High
+Moga,2023,99.9292,0.0708,Very High
+Moga,2024,99.9416,0.0584,Very High
+Moga,2025,99.9516,0.0484,Very High
+Moga,2026,99.9608,0.0392,Very High
+Moga,2027,99.9683,0.0317,Very High
+Moga,2028,99.9743,0.0257,Very High
+Moga,2029,99.9792,0.0208,Very High
+Moga,2030,99.9831,0.0169,Very High
+Pathankot,2023,99.8064,0.1936,Very High
+Pathankot,2024,99.8246,0.1754,Very High
+Pathankot,2025,99.8849,0.1151,Very High
+Pathankot,2026,99.9192,0.0808,Very High
+Pathankot,2027,99.9353,0.0647,Very High
+Pathankot,2028,99.9484,0.0516,Very High
+Pathankot,2029,99.9584,0.0416,Very High
+Pathankot,2030,99.9664,0.0336,Very High
+Patiala,2023,99.9507,0.0493,Very High
+Patiala,2024,99.9592,0.0408,Very High
+Patiala,2025,99.966,0.034,Very High
+Patiala,2026,99.9722,0.0278,Very High
+Patiala,2027,99.9772,0.0228,Very High
+Patiala,2028,99.9814,0.0186,Very High
+Patiala,2029,99.9848,0.0152,Very High
+Patiala,2030,99.9876,0.0124,Very High
+Rupnagar,2023,99.8107,0.1893,Very High
+Rupnagar,2024,99.8296,0.1704,Very High
+Rupnagar,2025,99.8858,0.1142,Very High
+Rupnagar,2026,99.9189,0.0811,Very High
+Rupnagar,2027,99.9347,0.0653,Very High
+Rupnagar,2028,99.9475,0.0525,Very High
+Rupnagar,2029,99.9576,0.0424,Very High
+Rupnagar,2030,99.9656,0.0344,Very High
+SAS Nagar,2023,99.8863,0.1137,Very High
+SAS Nagar,2024,99.8984,0.1016,Very High
+SAS Nagar,2025,99.9319,0.0681,Very High
+SAS Nagar,2026,99.9532,0.0468,Very High
+SAS Nagar,2027,99.9623,0.0377,Very High
+SAS Nagar,2028,99.9697,0.0303,Very High
+SAS Nagar,2029,99.9755,0.0245,Very High
+SAS Nagar,2030,99.9802,0.0198,Very High
+SBS Nagar,2023,99.8616,0.1384,Very High
+SBS Nagar,2024,99.8845,0.1155,Very High
+SBS Nagar,2025,99.9013,0.0987,Very High
+SBS Nagar,2026,99.92,0.08,Very High
+SBS Nagar,2027,99.9353,0.0647,Very High
+SBS Nagar,2028,99.9476,0.0524,Very High
+SBS Nagar,2029,99.9577,0.0423,Very High
+SBS Nagar,2030,99.9657,0.0343,Very High
+Sangrur,2023,99.875,0.125,Very High
+Sangrur,2024,99.8975,0.1025,Very High
+Sangrur,2025,99.9137,0.0863,Very High
+Sangrur,2026,99.9301,0.0699,Very High
+Sangrur,2027,99.9434,0.0566,Very High
+Sangrur,2028,99.9541,0.0459,Very High
+Sangrur,2029,99.9628,0.0372,Very High
+Sangrur,2030,99.9699,0.0301,Very High
+Sri Muktsar Sahib,2023,99.8608,0.1392,Very High
+Sri Muktsar Sahib,2024,99.8713,0.1287,Very High
+Sri Muktsar Sahib,2025,99.9152,0.0848,Very High
+Sri Muktsar Sahib,2026,99.9411,0.0589,Very High
+Sri Muktsar Sahib,2027,99.952,0.048,Very High
+Sri Muktsar Sahib,2028,99.9611,0.0389,Very High
+Sri Muktsar Sahib,2029,99.9683,0.0317,Very High
+Sri Muktsar Sahib,2030,99.9741,0.0259,Very High
+Tarn Taran,2023,99.8793,0.1207,Very High
+Tarn Taran,2024,99.8993,0.1007,Very High
+Tarn Taran,2025,99.9151,0.0849,Very High
+Tarn Taran,2026,99.9312,0.0688,Very High
+Tarn Taran,2027,99.9441,0.0559,Very High
+Tarn Taran,2028,99.9546,0.0454,Very High
+Tarn Taran,2029,99.9631,0.0369,Very High
+Tarn Taran,2030,99.9701,0.0299,Very High

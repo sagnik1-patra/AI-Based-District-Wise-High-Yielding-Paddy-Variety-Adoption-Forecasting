@@ -1,0 +1,30 @@
+{
+    "ANN_Training": {
+        "MAE": 3.085963350726712,
+        "MSE": 33.40085804794626,
+        "RMSE": 5.779347545177246,
+        "R2_Score": -0.15708402335506322,
+        "Accuracy_Within_5_Percentage_Points": 90.32258064516128
+    },
+    "ANN_Validation": {
+        "MAE": 0.9235031509399415,
+        "MSE": 20.0025536832491,
+        "RMSE": 4.47242145635327,
+        "R2_Score": -0.00991718875748604,
+        "Accuracy_Within_5_Percentage_Points": 98.86363636363636
+    },
+    "ANN_Testing": {
+        "MAE": 1.407204194502397,
+        "MSE": 42.16558434263888,
+        "RMSE": 6.493503241135626,
+        "R2_Score": -0.03622248679659368,
+        "Accuracy_Within_5_Percentage_Points": 97.72727272727273
+    },
+    "Persistence_Baseline": {
+        "MAE": 0.5568181818181818,
+        "MSE": 20.170454545454547,
+        "RMSE": 4.49115291940216,
+        "R2_Score": 0.5043095241117557,
+        "Accuracy_Within_5_Percentage_Points": 98.86363636363636
+    }
+}
