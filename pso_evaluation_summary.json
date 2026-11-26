@@ -1,0 +1,99 @@
+{
+    "Project": "PSO-Based HYV Paddy Adoption Forecasting",
+    "Algorithm": "Particle Swarm Optimization",
+    "Best_Parameters": {
+        "neurons_1": 75,
+        "neurons_2": 86,
+        "neurons_3": 23,
+        "learning_rate": 0.0015612137769623804,
+        "dropout_rate": 0.2491235008108708,
+        "batch_size": 32,
+        "l2_regularization": 0.0025282719321870505
+    },
+    "Global_Best_Position": [
+        74.82498630649275,
+        86.38082754399295,
+        22.984619197992288,
+        -2.8065376249334872,
+        0.2491235008108708,
+        1.8446895418406963,
+        -2.5971762166646055
+    ],
+    "Best_Validation_RMSE": 4.449535992351214,
+    "Training_Metrics": {
+        "MAE": 3.348515855112383,
+        "MSE": 33.24575293731697,
+        "RMSE": 5.765913018535484,
+        "R2_Score": -0.15171081871486392,
+        "Accuracy": 86.49193548387096
+    },
+    "Validation_Metrics": {
+        "MAE": 1.0463871210271662,
+        "MSE": 19.798370547228902,
+        "RMSE": 4.449535992351214,
+        "R2_Score": 0.00039189787148230515,
+        "Accuracy": 98.86363636363636
+    },
+    "Testing_Metrics": {
+        "MAE": 1.4167977246371182,
+        "MSE": 41.82301101162805,
+        "RMSE": 6.467071285491451,
+        "R2_Score": -0.027803720769645324,
+        "Accuracy": 97.72727272727273
+    },
+    "Persistence_Baseline": {
+        "MAE": 0.5568181818181818,
+        "MSE": 20.170454545454547,
+        "RMSE": 4.49115291940216,
+        "R2_Score": 0.5043095241117557,
+        "Accuracy": 98.86363636363636
+    },
+    "Model_Comparison": [
+        {
+            "Model": "Persistence",
+            "MAE": 0.5568181818181818,
+            "MSE": 20.170454545454547,
+            "RMSE": 4.49115291940216,
+            "R2_Score": 0.5043095241117557,
+            "Accuracy": 98.86363636363636
+        },
+        {
+            "Model": "Original ANN",
+            "MAE": 1.407204238636363,
+            "MSE": 42.16558365456254,
+            "RMSE": 6.493503188153721,
+            "R2_Score": -0.03622246988706457,
+            "Accuracy": 97.72727272727273
+        },
+        {
+            "Model": "AIS-ANN",
+            "MAE": 1.3962589886363643,
+            "MSE": 42.11786034842459,
+            "RMSE": 6.489827451359904,
+            "R2_Score": -0.03504966595856751,
+            "Accuracy": 97.72727272727273
+        },
+        {
+            "Model": "PSO-ANN",
+            "MAE": 1.4167977246371182,
+            "MSE": 41.82301101162805,
+            "RMSE": 6.467071285491451,
+            "R2_Score": -0.027803720769645324,
+            "Accuracy": 97.72727272727273
+        }
+    ],
+    "Accuracy_Definition": "Percentage of predictions within 5 percentage points",
+    "Training_Samples": 496,
+    "Validation_Samples": 88,
+    "Testing_Samples": 88,
+    "PSO_Particles": 10,
+    "PSO_Iterations": 9,
+    "Fitness_Evaluations": 90,
+    "Forecast_Start_Year": 2023,
+    "Forecast_End_Year": 2030,
+    "Forecast_Records": 176,
+    "Forecast_Districts": 22,
+    "Skipped_Districts": [],
+    "Execution_Time_Seconds": 1026.5215528011322,
+    "Forecast_Status": "Model estimates, not verified observations"
+}

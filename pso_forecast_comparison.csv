@@ -1,0 +1,529 @@
+District,Year,Predicted_HYV_Percentage,Model
+Amritsar,2023,99.7963,PSO-ANN
+Amritsar,2023,99.8886,Original ANN
+Amritsar,2023,99.8877,AIS-ANN
+Amritsar,2024,99.8147,PSO-ANN
+Amritsar,2024,99.9074,Original ANN
+Amritsar,2024,99.9024,AIS-ANN
+Amritsar,2025,99.8365,PSO-ANN
+Amritsar,2025,99.9223,Original ANN
+Amritsar,2025,99.9143,AIS-ANN
+Amritsar,2026,99.859,PSO-ANN
+Amritsar,2026,99.9373,Original ANN
+Amritsar,2026,99.927,AIS-ANN
+Amritsar,2027,99.8801,PSO-ANN
+Amritsar,2027,99.9492,Original ANN
+Amritsar,2027,99.9385,AIS-ANN
+Amritsar,2028,99.8983,PSO-ANN
+Amritsar,2028,99.9589,Original ANN
+Amritsar,2028,99.9481,AIS-ANN
+Amritsar,2029,99.9137,PSO-ANN
+Amritsar,2029,99.9667,Original ANN
+Amritsar,2029,99.9563,AIS-ANN
+Amritsar,2030,99.9267,PSO-ANN
+Amritsar,2030,99.973,Original ANN
+Amritsar,2030,99.9631,AIS-ANN
+Barnala,2023,99.7394,PSO-ANN
+Barnala,2023,99.869,Original ANN
+Barnala,2023,99.8791,AIS-ANN
+Barnala,2024,99.7622,PSO-ANN
+Barnala,2024,99.8884,Original ANN
+Barnala,2024,99.8943,AIS-ANN
+Barnala,2025,99.7895,PSO-ANN
+Barnala,2025,99.903,Original ANN
+Barnala,2025,99.9069,AIS-ANN
+Barnala,2026,99.8172,PSO-ANN
+Barnala,2026,99.9196,Original ANN
+Barnala,2026,99.9207,AIS-ANN
+Barnala,2027,99.8451,PSO-ANN
+Barnala,2027,99.9339,Original ANN
+Barnala,2027,99.9332,AIS-ANN
+Barnala,2028,99.869,PSO-ANN
+Barnala,2028,99.9461,Original ANN
+Barnala,2028,99.9437,AIS-ANN
+Barnala,2029,99.8892,PSO-ANN
+Barnala,2029,99.9561,Original ANN
+Barnala,2029,99.9525,AIS-ANN
+Barnala,2030,99.9062,PSO-ANN
+Barnala,2030,99.9643,Original ANN
+Barnala,2030,99.9599,AIS-ANN
+Bathinda,2023,99.5766,PSO-ANN
+Bathinda,2023,99.8046,Original ANN
+Bathinda,2023,99.6905,AIS-ANN
+Bathinda,2024,99.6094,PSO-ANN
+Bathinda,2024,99.8293,Original ANN
+Bathinda,2024,99.7612,AIS-ANN
+Bathinda,2025,99.7314,PSO-ANN
+Bathinda,2025,99.9093,Original ANN
+Bathinda,2025,99.8872,AIS-ANN
+Bathinda,2026,99.8479,PSO-ANN
+Bathinda,2026,99.9466,Original ANN
+Bathinda,2026,99.927,AIS-ANN
+Bathinda,2027,99.8739,PSO-ANN
+Bathinda,2027,99.9574,Original ANN
+Bathinda,2027,99.9415,AIS-ANN
+Bathinda,2028,99.897,PSO-ANN
+Bathinda,2028,99.9661,Original ANN
+Bathinda,2028,99.9519,AIS-ANN
+Bathinda,2029,99.9146,PSO-ANN
+Bathinda,2029,99.9726,Original ANN
+Bathinda,2029,99.9597,AIS-ANN
+Bathinda,2030,99.9276,PSO-ANN
+Bathinda,2030,99.9778,Original ANN
+Bathinda,2030,99.966,AIS-ANN
+Faridkot,2023,99.836,PSO-ANN
+Faridkot,2023,99.8791,Original ANN
+Faridkot,2023,99.8875,AIS-ANN
+Faridkot,2024,99.8533,PSO-ANN
+Faridkot,2024,99.8968,Original ANN
+Faridkot,2024,99.9018,AIS-ANN
+Faridkot,2025,99.8708,PSO-ANN
+Faridkot,2025,99.912,Original ANN
+Faridkot,2025,99.9138,AIS-ANN
+Faridkot,2026,99.8882,PSO-ANN
+Faridkot,2026,99.927,Original ANN
+Faridkot,2026,99.9266,AIS-ANN
+Faridkot,2027,99.9048,PSO-ANN
+Faridkot,2027,99.9403,Original ANN
+Faridkot,2027,99.9382,AIS-ANN
+Faridkot,2028,99.9189,PSO-ANN
+Faridkot,2028,99.9512,Original ANN
+Faridkot,2028,99.9478,AIS-ANN
+Faridkot,2029,99.931,PSO-ANN
+Faridkot,2029,99.9602,Original ANN
+Faridkot,2029,99.956,AIS-ANN
+Faridkot,2030,99.9414,PSO-ANN
+Faridkot,2030,99.9674,Original ANN
+Faridkot,2030,99.9628,AIS-ANN
+Fatehgarh Sahib,2023,99.8158,PSO-ANN
+Fatehgarh Sahib,2023,99.9502,Original ANN
+Fatehgarh Sahib,2023,99.9163,AIS-ANN
+Fatehgarh Sahib,2024,99.834,PSO-ANN
+Fatehgarh Sahib,2024,99.9591,Original ANN
+Fatehgarh Sahib,2024,99.9278,AIS-ANN
+Fatehgarh Sahib,2025,99.8532,PSO-ANN
+Fatehgarh Sahib,2025,99.9662,Original ANN
+Fatehgarh Sahib,2025,99.9372,AIS-ANN
+Fatehgarh Sahib,2026,99.8723,PSO-ANN
+Fatehgarh Sahib,2026,99.9724,Original ANN
+Fatehgarh Sahib,2026,99.9465,AIS-ANN
+Fatehgarh Sahib,2027,99.891,PSO-ANN
+Fatehgarh Sahib,2027,99.9775,Original ANN
+Fatehgarh Sahib,2027,99.9549,AIS-ANN
+Fatehgarh Sahib,2028,99.9072,PSO-ANN
+Fatehgarh Sahib,2028,99.9817,Original ANN
+Fatehgarh Sahib,2028,99.962,AIS-ANN
+Fatehgarh Sahib,2029,99.9212,PSO-ANN
+Fatehgarh Sahib,2029,99.9851,Original ANN
+Fatehgarh Sahib,2029,99.9679,AIS-ANN
+Fatehgarh Sahib,2030,99.933,PSO-ANN
+Fatehgarh Sahib,2030,99.9878,Original ANN
+Fatehgarh Sahib,2030,99.9729,AIS-ANN
+Fazilka,2023,99.9516,PSO-ANN
+Fazilka,2023,100.0,Original ANN
+Fazilka,2023,99.6641,AIS-ANN
+Fazilka,2024,99.9993,PSO-ANN
+Fazilka,2024,100.0,Original ANN
+Fazilka,2024,99.5681,AIS-ANN
+Fazilka,2025,99.9317,PSO-ANN
+Fazilka,2025,99.9997,Original ANN
+Fazilka,2025,99.964,AIS-ANN
+Fazilka,2026,99.8279,PSO-ANN
+Fazilka,2026,99.9243,Original ANN
+Fazilka,2026,99.9001,AIS-ANN
+Fazilka,2027,99.849,PSO-ANN
+Fazilka,2027,99.9379,Original ANN
+Fazilka,2027,99.9237,AIS-ANN
+Fazilka,2028,99.8696,PSO-ANN
+Fazilka,2028,99.9485,Original ANN
+Fazilka,2028,99.9381,AIS-ANN
+Fazilka,2029,99.8889,PSO-ANN
+Fazilka,2029,99.9585,Original ANN
+Fazilka,2029,99.9476,AIS-ANN
+Fazilka,2030,99.9061,PSO-ANN
+Fazilka,2030,99.9664,Original ANN
+Fazilka,2030,99.956,AIS-ANN
+Ferozepur,2023,99.736,PSO-ANN
+Ferozepur,2023,99.9103,Original ANN
+Ferozepur,2023,99.8669,AIS-ANN
+Ferozepur,2024,99.759,PSO-ANN
+Ferozepur,2024,99.926,Original ANN
+Ferozepur,2024,99.8837,AIS-ANN
+Ferozepur,2025,99.7848,PSO-ANN
+Ferozepur,2025,99.9385,Original ANN
+Ferozepur,2025,99.8971,AIS-ANN
+Ferozepur,2026,99.8148,PSO-ANN
+Ferozepur,2026,99.9503,Original ANN
+Ferozepur,2026,99.9121,AIS-ANN
+Ferozepur,2027,99.8431,PSO-ANN
+Ferozepur,2027,99.9597,Original ANN
+Ferozepur,2027,99.926,AIS-ANN
+Ferozepur,2028,99.8673,PSO-ANN
+Ferozepur,2028,99.9673,Original ANN
+Ferozepur,2028,99.9377,AIS-ANN
+Ferozepur,2029,99.8878,PSO-ANN
+Ferozepur,2029,99.9735,Original ANN
+Ferozepur,2029,99.9476,AIS-ANN
+Ferozepur,2030,99.9052,PSO-ANN
+Ferozepur,2030,99.9785,Original ANN
+Ferozepur,2030,99.9558,AIS-ANN
+Gurdaspur,2023,99.7961,PSO-ANN
+Gurdaspur,2023,99.7971,Original ANN
+Gurdaspur,2023,99.9028,AIS-ANN
+Gurdaspur,2024,99.8158,PSO-ANN
+Gurdaspur,2024,99.8303,Original ANN
+Gurdaspur,2024,99.9155,AIS-ANN
+Gurdaspur,2025,99.8384,PSO-ANN
+Gurdaspur,2025,99.8545,Original ANN
+Gurdaspur,2025,99.9261,AIS-ANN
+Gurdaspur,2026,99.8603,PSO-ANN
+Gurdaspur,2026,99.881,Original ANN
+Gurdaspur,2026,99.9372,AIS-ANN
+Gurdaspur,2027,99.8816,PSO-ANN
+Gurdaspur,2027,99.9034,Original ANN
+Gurdaspur,2027,99.9471,AIS-ANN
+Gurdaspur,2028,99.8997,PSO-ANN
+Gurdaspur,2028,99.9216,Original ANN
+Gurdaspur,2028,99.9555,AIS-ANN
+Gurdaspur,2029,99.9151,PSO-ANN
+Gurdaspur,2029,99.9364,Original ANN
+Gurdaspur,2029,99.9625,AIS-ANN
+Gurdaspur,2030,99.928,PSO-ANN
+Gurdaspur,2030,99.9483,Original ANN
+Gurdaspur,2030,99.9683,AIS-ANN
+Hoshiarpur,2023,99.606,PSO-ANN
+Hoshiarpur,2023,99.8374,Original ANN
+Hoshiarpur,2023,99.8468,AIS-ANN
+Hoshiarpur,2024,99.6622,PSO-ANN
+Hoshiarpur,2024,99.8542,Original ANN
+Hoshiarpur,2024,99.884,AIS-ANN
+Hoshiarpur,2025,99.7364,PSO-ANN
+Hoshiarpur,2025,99.9015,Original ANN
+Hoshiarpur,2025,99.9253,AIS-ANN
+Hoshiarpur,2026,99.8135,PSO-ANN
+Hoshiarpur,2026,99.9307,Original ANN
+Hoshiarpur,2026,99.9454,AIS-ANN
+Hoshiarpur,2027,99.8441,PSO-ANN
+Hoshiarpur,2027,99.9441,Original ANN
+Hoshiarpur,2027,99.9545,AIS-ANN
+Hoshiarpur,2028,99.8702,PSO-ANN
+Hoshiarpur,2028,99.9551,Original ANN
+Hoshiarpur,2028,99.9619,AIS-ANN
+Hoshiarpur,2029,99.8913,PSO-ANN
+Hoshiarpur,2029,99.9636,Original ANN
+Hoshiarpur,2029,99.9678,AIS-ANN
+Hoshiarpur,2030,99.9077,PSO-ANN
+Hoshiarpur,2030,99.9705,Original ANN
+Hoshiarpur,2030,99.9728,AIS-ANN
+Jalandhar,2023,99.7859,PSO-ANN
+Jalandhar,2023,99.92,Original ANN
+Jalandhar,2023,99.9031,AIS-ANN
+Jalandhar,2024,99.8048,PSO-ANN
+Jalandhar,2024,99.9336,Original ANN
+Jalandhar,2024,99.9165,AIS-ANN
+Jalandhar,2025,99.8248,PSO-ANN
+Jalandhar,2025,99.9447,Original ANN
+Jalandhar,2025,99.9269,AIS-ANN
+Jalandhar,2026,99.8464,PSO-ANN
+Jalandhar,2026,99.9549,Original ANN
+Jalandhar,2026,99.938,AIS-ANN
+Jalandhar,2027,99.8691,PSO-ANN
+Jalandhar,2027,99.9632,Original ANN
+Jalandhar,2027,99.9478,AIS-ANN
+Jalandhar,2028,99.8886,PSO-ANN
+Jalandhar,2028,99.97,Original ANN
+Jalandhar,2028,99.9561,AIS-ANN
+Jalandhar,2029,99.9052,PSO-ANN
+Jalandhar,2029,99.9756,Original ANN
+Jalandhar,2029,99.963,AIS-ANN
+Jalandhar,2030,99.9193,PSO-ANN
+Jalandhar,2030,99.9801,Original ANN
+Jalandhar,2030,99.9688,AIS-ANN
+Kapurthala,2023,99.84,PSO-ANN
+Kapurthala,2023,99.8588,Original ANN
+Kapurthala,2023,99.9369,AIS-ANN
+Kapurthala,2024,99.8563,PSO-ANN
+Kapurthala,2024,99.8801,Original ANN
+Kapurthala,2024,99.9456,AIS-ANN
+Kapurthala,2025,99.8738,PSO-ANN
+Kapurthala,2025,99.8963,Original ANN
+Kapurthala,2025,99.9529,AIS-ANN
+Kapurthala,2026,99.8912,PSO-ANN
+Kapurthala,2026,99.9144,Original ANN
+Kapurthala,2026,99.9599,AIS-ANN
+Kapurthala,2027,99.9072,PSO-ANN
+Kapurthala,2027,99.9299,Original ANN
+Kapurthala,2027,99.9661,AIS-ANN
+Kapurthala,2028,99.9209,PSO-ANN
+Kapurthala,2028,99.9427,Original ANN
+Kapurthala,2028,99.9713,AIS-ANN
+Kapurthala,2029,99.9327,PSO-ANN
+Kapurthala,2029,99.9532,Original ANN
+Kapurthala,2029,99.9757,AIS-ANN
+Kapurthala,2030,99.9429,PSO-ANN
+Kapurthala,2030,99.9617,Original ANN
+Kapurthala,2030,99.9794,AIS-ANN
+Ludhiana,2023,99.748,PSO-ANN
+Ludhiana,2023,99.8599,Original ANN
+Ludhiana,2023,99.9263,AIS-ANN
+Ludhiana,2024,99.8273,PSO-ANN
+Ludhiana,2024,99.9004,Original ANN
+Ludhiana,2024,99.9454,AIS-ANN
+Ludhiana,2025,99.8485,PSO-ANN
+Ludhiana,2025,99.9158,Original ANN
+Ludhiana,2025,99.9526,AIS-ANN
+Ludhiana,2026,99.8678,PSO-ANN
+Ludhiana,2026,99.9316,Original ANN
+Ludhiana,2026,99.9598,AIS-ANN
+Ludhiana,2027,99.8895,PSO-ANN
+Ludhiana,2027,99.9447,Original ANN
+Ludhiana,2027,99.966,AIS-ANN
+Ludhiana,2028,99.906,PSO-ANN
+Ludhiana,2028,99.9552,Original ANN
+Ludhiana,2028,99.9712,AIS-ANN
+Ludhiana,2029,99.92,PSO-ANN
+Ludhiana,2029,99.9637,Original ANN
+Ludhiana,2029,99.9756,AIS-ANN
+Ludhiana,2030,99.932,PSO-ANN
+Ludhiana,2030,99.9705,Original ANN
+Ludhiana,2030,99.9793,AIS-ANN
+Mansa,2023,99.3295,PSO-ANN
+Mansa,2023,99.6036,Original ANN
+Mansa,2023,99.4788,AIS-ANN
+Mansa,2024,99.4347,PSO-ANN
+Mansa,2024,99.6195,Original ANN
+Mansa,2024,99.6197,AIS-ANN
+Mansa,2025,99.654,PSO-ANN
+Mansa,2025,99.8296,Original ANN
+Mansa,2025,99.8628,AIS-ANN
+Mansa,2026,99.8361,PSO-ANN
+Mansa,2026,99.9087,Original ANN
+Mansa,2026,99.9226,AIS-ANN
+Mansa,2027,99.8686,PSO-ANN
+Mansa,2027,99.9288,Original ANN
+Mansa,2027,99.9411,AIS-ANN
+Mansa,2028,99.8967,PSO-ANN
+Mansa,2028,99.9449,Original ANN
+Mansa,2028,99.9529,AIS-ANN
+Mansa,2029,99.9163,PSO-ANN
+Mansa,2029,99.9557,Original ANN
+Mansa,2029,99.9607,AIS-ANN
+Mansa,2030,99.9294,PSO-ANN
+Mansa,2030,99.964,Original ANN
+Mansa,2030,99.9669,AIS-ANN
+Moga,2023,99.7826,PSO-ANN
+Moga,2023,99.9292,Original ANN
+Moga,2023,99.9104,AIS-ANN
+Moga,2024,99.8029,PSO-ANN
+Moga,2024,99.9416,Original ANN
+Moga,2024,99.9227,AIS-ANN
+Moga,2025,99.827,PSO-ANN
+Moga,2025,99.9516,Original ANN
+Moga,2025,99.9326,AIS-ANN
+Moga,2026,99.8515,PSO-ANN
+Moga,2026,99.9608,Original ANN
+Moga,2026,99.9427,AIS-ANN
+Moga,2027,99.874,PSO-ANN
+Moga,2027,99.9683,Original ANN
+Moga,2027,99.9517,AIS-ANN
+Moga,2028,99.8933,PSO-ANN
+Moga,2028,99.9743,Original ANN
+Moga,2028,99.9592,AIS-ANN
+Moga,2029,99.9095,PSO-ANN
+Moga,2029,99.9792,Original ANN
+Moga,2029,99.9656,AIS-ANN
+Moga,2030,99.9233,PSO-ANN
+Moga,2030,99.9831,Original ANN
+Moga,2030,99.9709,AIS-ANN
+Pathankot,2023,99.5913,PSO-ANN
+Pathankot,2023,99.8064,Original ANN
+Pathankot,2023,99.7537,AIS-ANN
+Pathankot,2024,99.6547,PSO-ANN
+Pathankot,2024,99.8246,Original ANN
+Pathankot,2024,99.81,AIS-ANN
+Pathankot,2025,99.73,PSO-ANN
+Pathankot,2025,99.8849,Original ANN
+Pathankot,2025,99.8747,AIS-ANN
+Pathankot,2026,99.804,PSO-ANN
+Pathankot,2026,99.9192,Original ANN
+Pathankot,2026,99.9083,AIS-ANN
+Pathankot,2027,99.8375,PSO-ANN
+Pathankot,2027,99.9353,Original ANN
+Pathankot,2027,99.9248,AIS-ANN
+Pathankot,2028,99.8655,PSO-ANN
+Pathankot,2028,99.9484,Original ANN
+Pathankot,2028,99.9377,AIS-ANN
+Pathankot,2029,99.8881,PSO-ANN
+Pathankot,2029,99.9584,Original ANN
+Pathankot,2029,99.9477,AIS-ANN
+Pathankot,2030,99.9058,PSO-ANN
+Pathankot,2030,99.9664,Original ANN
+Pathankot,2030,99.956,AIS-ANN
+Patiala,2023,99.8027,PSO-ANN
+Patiala,2023,99.9507,Original ANN
+Patiala,2023,99.914,AIS-ANN
+Patiala,2024,99.8223,PSO-ANN
+Patiala,2024,99.9592,Original ANN
+Patiala,2024,99.9257,AIS-ANN
+Patiala,2025,99.845,PSO-ANN
+Patiala,2025,99.966,Original ANN
+Patiala,2025,99.9353,AIS-ANN
+Patiala,2026,99.8679,PSO-ANN
+Patiala,2026,99.9722,Original ANN
+Patiala,2026,99.9449,AIS-ANN
+Patiala,2027,99.8884,PSO-ANN
+Patiala,2027,99.9772,Original ANN
+Patiala,2027,99.9535,AIS-ANN
+Patiala,2028,99.9058,PSO-ANN
+Patiala,2028,99.9814,Original ANN
+Patiala,2028,99.9608,AIS-ANN
+Patiala,2029,99.9204,PSO-ANN
+Patiala,2029,99.9848,Original ANN
+Patiala,2029,99.9669,AIS-ANN
+Patiala,2030,99.9327,PSO-ANN
+Patiala,2030,99.9876,Original ANN
+Patiala,2030,99.972,AIS-ANN
+Rupnagar,2023,99.6804,PSO-ANN
+Rupnagar,2023,99.8107,Original ANN
+Rupnagar,2023,99.8622,AIS-ANN
+Rupnagar,2024,99.7298,PSO-ANN
+Rupnagar,2024,99.8296,Original ANN
+Rupnagar,2024,99.8964,AIS-ANN
+Rupnagar,2025,99.793,PSO-ANN
+Rupnagar,2025,99.8858,Original ANN
+Rupnagar,2025,99.9343,AIS-ANN
+Rupnagar,2026,99.8523,PSO-ANN
+Rupnagar,2026,99.9189,Original ANN
+Rupnagar,2026,99.9511,AIS-ANN
+Rupnagar,2027,99.8767,PSO-ANN
+Rupnagar,2027,99.9347,Original ANN
+Rupnagar,2027,99.9593,AIS-ANN
+Rupnagar,2028,99.8971,PSO-ANN
+Rupnagar,2028,99.9475,Original ANN
+Rupnagar,2028,99.9659,AIS-ANN
+Rupnagar,2029,99.9137,PSO-ANN
+Rupnagar,2029,99.9576,Original ANN
+Rupnagar,2029,99.9713,AIS-ANN
+Rupnagar,2030,99.9269,PSO-ANN
+Rupnagar,2030,99.9656,Original ANN
+Rupnagar,2030,99.9758,AIS-ANN
+SAS Nagar,2023,99.5938,PSO-ANN
+SAS Nagar,2023,99.8863,Original ANN
+SAS Nagar,2023,99.8132,AIS-ANN
+SAS Nagar,2024,99.6588,PSO-ANN
+SAS Nagar,2024,99.8984,Original ANN
+SAS Nagar,2024,99.856,AIS-ANN
+SAS Nagar,2025,99.7337,PSO-ANN
+SAS Nagar,2025,99.9319,Original ANN
+SAS Nagar,2025,99.9068,AIS-ANN
+SAS Nagar,2026,99.8077,PSO-ANN
+SAS Nagar,2026,99.9532,Original ANN
+SAS Nagar,2026,99.9321,AIS-ANN
+SAS Nagar,2027,99.8406,PSO-ANN
+SAS Nagar,2027,99.9623,Original ANN
+SAS Nagar,2027,99.9438,AIS-ANN
+SAS Nagar,2028,99.8678,PSO-ANN
+SAS Nagar,2028,99.9697,Original ANN
+SAS Nagar,2028,99.9532,AIS-ANN
+SAS Nagar,2029,99.8898,PSO-ANN
+SAS Nagar,2029,99.9755,Original ANN
+SAS Nagar,2029,99.9606,AIS-ANN
+SAS Nagar,2030,99.907,PSO-ANN
+SAS Nagar,2030,99.9802,Original ANN
+SAS Nagar,2030,99.9668,AIS-ANN
+SBS Nagar,2023,99.7253,PSO-ANN
+SBS Nagar,2023,99.8616,Original ANN
+SBS Nagar,2023,99.8854,AIS-ANN
+SBS Nagar,2024,99.7466,PSO-ANN
+SBS Nagar,2024,99.8845,Original ANN
+SBS Nagar,2024,99.9007,AIS-ANN
+SBS Nagar,2025,99.7743,PSO-ANN
+SBS Nagar,2025,99.9013,Original ANN
+SBS Nagar,2025,99.9125,AIS-ANN
+SBS Nagar,2026,99.8034,PSO-ANN
+SBS Nagar,2026,99.92,Original ANN
+SBS Nagar,2026,99.9257,AIS-ANN
+SBS Nagar,2027,99.833,PSO-ANN
+SBS Nagar,2027,99.9353,Original ANN
+SBS Nagar,2027,99.9375,AIS-ANN
+SBS Nagar,2028,99.8584,PSO-ANN
+SBS Nagar,2028,99.9476,Original ANN
+SBS Nagar,2028,99.9474,AIS-ANN
+SBS Nagar,2029,99.88,PSO-ANN
+SBS Nagar,2029,99.9577,Original ANN
+SBS Nagar,2029,99.9557,AIS-ANN
+SBS Nagar,2030,99.8982,PSO-ANN
+SBS Nagar,2030,99.9657,Original ANN
+SBS Nagar,2030,99.9626,AIS-ANN
+Sangrur,2023,99.7376,PSO-ANN
+Sangrur,2023,99.875,Original ANN
+Sangrur,2023,99.862,AIS-ANN
+Sangrur,2024,99.757,PSO-ANN
+Sangrur,2024,99.8975,Original ANN
+Sangrur,2024,99.8788,AIS-ANN
+Sangrur,2025,99.7844,PSO-ANN
+Sangrur,2025,99.9137,Original ANN
+Sangrur,2025,99.8926,AIS-ANN
+Sangrur,2026,99.8123,PSO-ANN
+Sangrur,2026,99.9301,Original ANN
+Sangrur,2026,99.9085,AIS-ANN
+Sangrur,2027,99.8409,PSO-ANN
+Sangrur,2027,99.9434,Original ANN
+Sangrur,2027,99.9229,AIS-ANN
+Sangrur,2028,99.8656,PSO-ANN
+Sangrur,2028,99.9541,Original ANN
+Sangrur,2028,99.935,AIS-ANN
+Sangrur,2029,99.8865,PSO-ANN
+Sangrur,2029,99.9628,Original ANN
+Sangrur,2029,99.9452,AIS-ANN
+Sangrur,2030,99.904,PSO-ANN
+Sangrur,2030,99.9699,Original ANN
+Sangrur,2030,99.9538,AIS-ANN
+Sri Muktsar Sahib,2023,99.7113,PSO-ANN
+Sri Muktsar Sahib,2023,99.8608,Original ANN
+Sri Muktsar Sahib,2023,99.7961,AIS-ANN
+Sri Muktsar Sahib,2024,99.7577,PSO-ANN
+Sri Muktsar Sahib,2024,99.8713,Original ANN
+Sri Muktsar Sahib,2024,99.8448,AIS-ANN
+Sri Muktsar Sahib,2025,99.8137,PSO-ANN
+Sri Muktsar Sahib,2025,99.9152,Original ANN
+Sri Muktsar Sahib,2025,99.8981,AIS-ANN
+Sri Muktsar Sahib,2026,99.8702,PSO-ANN
+Sri Muktsar Sahib,2026,99.9411,Original ANN
+Sri Muktsar Sahib,2026,99.9255,AIS-ANN
+Sri Muktsar Sahib,2027,99.8911,PSO-ANN
+Sri Muktsar Sahib,2027,99.952,Original ANN
+Sri Muktsar Sahib,2027,99.9385,AIS-ANN
+Sri Muktsar Sahib,2028,99.9087,PSO-ANN
+Sri Muktsar Sahib,2028,99.9611,Original ANN
+Sri Muktsar Sahib,2028,99.9488,AIS-ANN
+Sri Muktsar Sahib,2029,99.9233,PSO-ANN
+Sri Muktsar Sahib,2029,99.9683,Original ANN
+Sri Muktsar Sahib,2029,99.957,AIS-ANN
+Sri Muktsar Sahib,2030,99.9348,PSO-ANN
+Sri Muktsar Sahib,2030,99.9741,Original ANN
+Sri Muktsar Sahib,2030,99.9637,AIS-ANN
+Tarn Taran,2023,99.7729,PSO-ANN
+Tarn Taran,2023,99.8793,Original ANN
+Tarn Taran,2023,99.924,AIS-ANN
+Tarn Taran,2024,99.7916,PSO-ANN
+Tarn Taran,2024,99.8993,Original ANN
+Tarn Taran,2024,99.9346,AIS-ANN
+Tarn Taran,2025,99.8186,PSO-ANN
+Tarn Taran,2025,99.9151,Original ANN
+Tarn Taran,2025,99.9432,AIS-ANN
+Tarn Taran,2026,99.8434,PSO-ANN
+Tarn Taran,2026,99.9312,Original ANN
+Tarn Taran,2026,99.9517,AIS-ANN
+Tarn Taran,2027,99.8677,PSO-ANN
+Tarn Taran,2027,99.9441,Original ANN
+Tarn Taran,2027,99.9593,AIS-ANN
+Tarn Taran,2028,99.8884,PSO-ANN
+Tarn Taran,2028,99.9546,Original ANN
+Tarn Taran,2028,99.9656,AIS-ANN
+Tarn Taran,2029,99.9058,PSO-ANN
+Tarn Taran,2029,99.9631,Original ANN
+Tarn Taran,2029,99.971,AIS-ANN
+Tarn Taran,2030,99.9204,PSO-ANN
+Tarn Taran,2030,99.9701,Original ANN
+Tarn Taran,2030,99.9755,AIS-ANN

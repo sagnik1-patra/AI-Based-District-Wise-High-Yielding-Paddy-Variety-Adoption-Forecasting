@@ -1,0 +1,177 @@
+District,Year,Predicted_HYV_Percentage,Adoption_Gap,Adoption_Category,Model
+Amritsar,2023,99.7963,0.2037,Very High,PSO-Optimized ANN
+Amritsar,2024,99.8147,0.1853,Very High,PSO-Optimized ANN
+Amritsar,2025,99.8365,0.1635,Very High,PSO-Optimized ANN
+Amritsar,2026,99.859,0.141,Very High,PSO-Optimized ANN
+Amritsar,2027,99.8801,0.1199,Very High,PSO-Optimized ANN
+Amritsar,2028,99.8983,0.1017,Very High,PSO-Optimized ANN
+Amritsar,2029,99.9137,0.0863,Very High,PSO-Optimized ANN
+Amritsar,2030,99.9267,0.0733,Very High,PSO-Optimized ANN
+Barnala,2023,99.7394,0.2606,Very High,PSO-Optimized ANN
+Barnala,2024,99.7622,0.2378,Very High,PSO-Optimized ANN
+Barnala,2025,99.7895,0.2105,Very High,PSO-Optimized ANN
+Barnala,2026,99.8172,0.1828,Very High,PSO-Optimized ANN
+Barnala,2027,99.8451,0.1549,Very High,PSO-Optimized ANN
+Barnala,2028,99.869,0.131,Very High,PSO-Optimized ANN
+Barnala,2029,99.8892,0.1108,Very High,PSO-Optimized ANN
+Barnala,2030,99.9062,0.0938,Very High,PSO-Optimized ANN
+Bathinda,2023,99.5766,0.4234,Very High,PSO-Optimized ANN
+Bathinda,2024,99.6094,0.3906,Very High,PSO-Optimized ANN
+Bathinda,2025,99.7314,0.2686,Very High,PSO-Optimized ANN
+Bathinda,2026,99.8479,0.1521,Very High,PSO-Optimized ANN
+Bathinda,2027,99.8739,0.1261,Very High,PSO-Optimized ANN
+Bathinda,2028,99.897,0.103,Very High,PSO-Optimized ANN
+Bathinda,2029,99.9146,0.0854,Very High,PSO-Optimized ANN
+Bathinda,2030,99.9276,0.0724,Very High,PSO-Optimized ANN
+Faridkot,2023,99.836,0.164,Very High,PSO-Optimized ANN
+Faridkot,2024,99.8533,0.1467,Very High,PSO-Optimized ANN
+Faridkot,2025,99.8708,0.1292,Very High,PSO-Optimized ANN
+Faridkot,2026,99.8882,0.1118,Very High,PSO-Optimized ANN
+Faridkot,2027,99.9048,0.0952,Very High,PSO-Optimized ANN
+Faridkot,2028,99.9189,0.0811,Very High,PSO-Optimized ANN
+Faridkot,2029,99.931,0.069,Very High,PSO-Optimized ANN
+Faridkot,2030,99.9414,0.0586,Very High,PSO-Optimized ANN
+Fatehgarh Sahib,2023,99.8158,0.1842,Very High,PSO-Optimized ANN
+Fatehgarh Sahib,2024,99.834,0.166,Very High,PSO-Optimized ANN
+Fatehgarh Sahib,2025,99.8532,0.1468,Very High,PSO-Optimized ANN
+Fatehgarh Sahib,2026,99.8723,0.1277,Very High,PSO-Optimized ANN
+Fatehgarh Sahib,2027,99.891,0.109,Very High,PSO-Optimized ANN
+Fatehgarh Sahib,2028,99.9072,0.0928,Very High,PSO-Optimized ANN
+Fatehgarh Sahib,2029,99.9212,0.0788,Very High,PSO-Optimized ANN
+Fatehgarh Sahib,2030,99.933,0.067,Very High,PSO-Optimized ANN
+Fazilka,2023,99.9516,0.0484,Very High,PSO-Optimized ANN
+Fazilka,2024,99.9993,0.0007,Very High,PSO-Optimized ANN
+Fazilka,2025,99.9317,0.0683,Very High,PSO-Optimized ANN
+Fazilka,2026,99.8279,0.1721,Very High,PSO-Optimized ANN
+Fazilka,2027,99.849,0.151,Very High,PSO-Optimized ANN
+Fazilka,2028,99.8696,0.1304,Very High,PSO-Optimized ANN
+Fazilka,2029,99.8889,0.1111,Very High,PSO-Optimized ANN
+Fazilka,2030,99.9061,0.0939,Very High,PSO-Optimized ANN
+Ferozepur,2023,99.736,0.264,Very High,PSO-Optimized ANN
+Ferozepur,2024,99.759,0.241,Very High,PSO-Optimized ANN
+Ferozepur,2025,99.7848,0.2152,Very High,PSO-Optimized ANN
+Ferozepur,2026,99.8148,0.1852,Very High,PSO-Optimized ANN
+Ferozepur,2027,99.8431,0.1569,Very High,PSO-Optimized ANN
+Ferozepur,2028,99.8673,0.1327,Very High,PSO-Optimized ANN
+Ferozepur,2029,99.8878,0.1122,Very High,PSO-Optimized ANN
+Ferozepur,2030,99.9052,0.0948,Very High,PSO-Optimized ANN
+Gurdaspur,2023,99.7961,0.2039,Very High,PSO-Optimized ANN
+Gurdaspur,2024,99.8158,0.1842,Very High,PSO-Optimized ANN
+Gurdaspur,2025,99.8384,0.1616,Very High,PSO-Optimized ANN
+Gurdaspur,2026,99.8603,0.1397,Very High,PSO-Optimized ANN
+Gurdaspur,2027,99.8816,0.1184,Very High,PSO-Optimized ANN
+Gurdaspur,2028,99.8997,0.1003,Very High,PSO-Optimized ANN
+Gurdaspur,2029,99.9151,0.0849,Very High,PSO-Optimized ANN
+Gurdaspur,2030,99.928,0.072,Very High,PSO-Optimized ANN
+Hoshiarpur,2023,99.606,0.394,Very High,PSO-Optimized ANN
+Hoshiarpur,2024,99.6622,0.3378,Very High,PSO-Optimized ANN
+Hoshiarpur,2025,99.7364,0.2636,Very High,PSO-Optimized ANN
+Hoshiarpur,2026,99.8135,0.1865,Very High,PSO-Optimized ANN
+Hoshiarpur,2027,99.8441,0.1559,Very High,PSO-Optimized ANN
+Hoshiarpur,2028,99.8702,0.1298,Very High,PSO-Optimized ANN
+Hoshiarpur,2029,99.8913,0.1087,Very High,PSO-Optimized ANN
+Hoshiarpur,2030,99.9077,0.0923,Very High,PSO-Optimized ANN
+Jalandhar,2023,99.7859,0.2141,Very High,PSO-Optimized ANN
+Jalandhar,2024,99.8048,0.1952,Very High,PSO-Optimized ANN
+Jalandhar,2025,99.8248,0.1752,Very High,PSO-Optimized ANN
+Jalandhar,2026,99.8464,0.1536,Very High,PSO-Optimized ANN
+Jalandhar,2027,99.8691,0.1309,Very High,PSO-Optimized ANN
+Jalandhar,2028,99.8886,0.1114,Very High,PSO-Optimized ANN
+Jalandhar,2029,99.9052,0.0948,Very High,PSO-Optimized ANN
+Jalandhar,2030,99.9193,0.0807,Very High,PSO-Optimized ANN
+Kapurthala,2023,99.84,0.16,Very High,PSO-Optimized ANN
+Kapurthala,2024,99.8563,0.1437,Very High,PSO-Optimized ANN
+Kapurthala,2025,99.8738,0.1262,Very High,PSO-Optimized ANN
+Kapurthala,2026,99.8912,0.1088,Very High,PSO-Optimized ANN
+Kapurthala,2027,99.9072,0.0928,Very High,PSO-Optimized ANN
+Kapurthala,2028,99.9209,0.0791,Very High,PSO-Optimized ANN
+Kapurthala,2029,99.9327,0.0673,Very High,PSO-Optimized ANN
+Kapurthala,2030,99.9429,0.0571,Very High,PSO-Optimized ANN
+Ludhiana,2023,99.748,0.252,Very High,PSO-Optimized ANN
+Ludhiana,2024,99.8273,0.1727,Very High,PSO-Optimized ANN
+Ludhiana,2025,99.8485,0.1515,Very High,PSO-Optimized ANN
+Ludhiana,2026,99.8678,0.1322,Very High,PSO-Optimized ANN
+Ludhiana,2027,99.8895,0.1105,Very High,PSO-Optimized ANN
+Ludhiana,2028,99.906,0.094,Very High,PSO-Optimized ANN
+Ludhiana,2029,99.92,0.08,Very High,PSO-Optimized ANN
+Ludhiana,2030,99.932,0.068,Very High,PSO-Optimized ANN
+Mansa,2023,99.3295,0.6705,Very High,PSO-Optimized ANN
+Mansa,2024,99.4347,0.5653,Very High,PSO-Optimized ANN
+Mansa,2025,99.654,0.346,Very High,PSO-Optimized ANN
+Mansa,2026,99.8361,0.1639,Very High,PSO-Optimized ANN
+Mansa,2027,99.8686,0.1314,Very High,PSO-Optimized ANN
+Mansa,2028,99.8967,0.1033,Very High,PSO-Optimized ANN
+Mansa,2029,99.9163,0.0837,Very High,PSO-Optimized ANN
+Mansa,2030,99.9294,0.0706,Very High,PSO-Optimized ANN
+Moga,2023,99.7826,0.2174,Very High,PSO-Optimized ANN
+Moga,2024,99.8029,0.1971,Very High,PSO-Optimized ANN
+Moga,2025,99.827,0.173,Very High,PSO-Optimized ANN
+Moga,2026,99.8515,0.1485,Very High,PSO-Optimized ANN
+Moga,2027,99.874,0.126,Very High,PSO-Optimized ANN
+Moga,2028,99.8933,0.1067,Very High,PSO-Optimized ANN
+Moga,2029,99.9095,0.0905,Very High,PSO-Optimized ANN
+Moga,2030,99.9233,0.0767,Very High,PSO-Optimized ANN
+Pathankot,2023,99.5913,0.4087,Very High,PSO-Optimized ANN
+Pathankot,2024,99.6547,0.3453,Very High,PSO-Optimized ANN
+Pathankot,2025,99.73,0.27,Very High,PSO-Optimized ANN
+Pathankot,2026,99.804,0.196,Very High,PSO-Optimized ANN
+Pathankot,2027,99.8375,0.1625,Very High,PSO-Optimized ANN
+Pathankot,2028,99.8655,0.1345,Very High,PSO-Optimized ANN
+Pathankot,2029,99.8881,0.1119,Very High,PSO-Optimized ANN
+Pathankot,2030,99.9058,0.0942,Very High,PSO-Optimized ANN
+Patiala,2023,99.8027,0.1973,Very High,PSO-Optimized ANN
+Patiala,2024,99.8223,0.1777,Very High,PSO-Optimized ANN
+Patiala,2025,99.845,0.155,Very High,PSO-Optimized ANN
+Patiala,2026,99.8679,0.1321,Very High,PSO-Optimized ANN
+Patiala,2027,99.8884,0.1116,Very High,PSO-Optimized ANN
+Patiala,2028,99.9058,0.0942,Very High,PSO-Optimized ANN
+Patiala,2029,99.9204,0.0796,Very High,PSO-Optimized ANN
+Patiala,2030,99.9327,0.0673,Very High,PSO-Optimized ANN
+Rupnagar,2023,99.6804,0.3196,Very High,PSO-Optimized ANN
+Rupnagar,2024,99.7298,0.2702,Very High,PSO-Optimized ANN
+Rupnagar,2025,99.793,0.207,Very High,PSO-Optimized ANN
+Rupnagar,2026,99.8523,0.1477,Very High,PSO-Optimized ANN
+Rupnagar,2027,99.8767,0.1233,Very High,PSO-Optimized ANN
+Rupnagar,2028,99.8971,0.1029,Very High,PSO-Optimized ANN
+Rupnagar,2029,99.9137,0.0863,Very High,PSO-Optimized ANN
+Rupnagar,2030,99.9269,0.0731,Very High,PSO-Optimized ANN
+SAS Nagar,2023,99.5938,0.4062,Very High,PSO-Optimized ANN
+SAS Nagar,2024,99.6588,0.3412,Very High,PSO-Optimized ANN
+SAS Nagar,2025,99.7337,0.2663,Very High,PSO-Optimized ANN
+SAS Nagar,2026,99.8077,0.1923,Very High,PSO-Optimized ANN
+SAS Nagar,2027,99.8406,0.1594,Very High,PSO-Optimized ANN
+SAS Nagar,2028,99.8678,0.1322,Very High,PSO-Optimized ANN
+SAS Nagar,2029,99.8898,0.1102,Very High,PSO-Optimized ANN
+SAS Nagar,2030,99.907,0.093,Very High,PSO-Optimized ANN
+SBS Nagar,2023,99.7253,0.2747,Very High,PSO-Optimized ANN
+SBS Nagar,2024,99.7466,0.2534,Very High,PSO-Optimized ANN
+SBS Nagar,2025,99.7743,0.2257,Very High,PSO-Optimized ANN
+SBS Nagar,2026,99.8034,0.1966,Very High,PSO-Optimized ANN
+SBS Nagar,2027,99.833,0.167,Very High,PSO-Optimized ANN
+SBS Nagar,2028,99.8584,0.1416,Very High,PSO-Optimized ANN
+SBS Nagar,2029,99.88,0.12,Very High,PSO-Optimized ANN
+SBS Nagar,2030,99.8982,0.1018,Very High,PSO-Optimized ANN
+Sangrur,2023,99.7376,0.2624,Very High,PSO-Optimized ANN
+Sangrur,2024,99.757,0.243,Very High,PSO-Optimized ANN
+Sangrur,2025,99.7844,0.2156,Very High,PSO-Optimized ANN
+Sangrur,2026,99.8123,0.1877,Very High,PSO-Optimized ANN
+Sangrur,2027,99.8409,0.1591,Very High,PSO-Optimized ANN
+Sangrur,2028,99.8656,0.1344,Very High,PSO-Optimized ANN
+Sangrur,2029,99.8865,0.1135,Very High,PSO-Optimized ANN
+Sangrur,2030,99.904,0.096,Very High,PSO-Optimized ANN
+Sri Muktsar Sahib,2023,99.7113,0.2887,Very High,PSO-Optimized ANN
+Sri Muktsar Sahib,2024,99.7577,0.2423,Very High,PSO-Optimized ANN
+Sri Muktsar Sahib,2025,99.8137,0.1863,Very High,PSO-Optimized ANN
+Sri Muktsar Sahib,2026,99.8702,0.1298,Very High,PSO-Optimized ANN
+Sri Muktsar Sahib,2027,99.8911,0.1089,Very High,PSO-Optimized ANN
+Sri Muktsar Sahib,2028,99.9087,0.0913,Very High,PSO-Optimized ANN
+Sri Muktsar Sahib,2029,99.9233,0.0767,Very High,PSO-Optimized ANN
+Sri Muktsar Sahib,2030,99.9348,0.0652,Very High,PSO-Optimized ANN
+Tarn Taran,2023,99.7729,0.2271,Very High,PSO-Optimized ANN
+Tarn Taran,2024,99.7916,0.2084,Very High,PSO-Optimized ANN
+Tarn Taran,2025,99.8186,0.1814,Very High,PSO-Optimized ANN
+Tarn Taran,2026,99.8434,0.1566,Very High,PSO-Optimized ANN
+Tarn Taran,2027,99.8677,0.1323,Very High,PSO-Optimized ANN
+Tarn Taran,2028,99.8884,0.1116,Very High,PSO-Optimized ANN
+Tarn Taran,2029,99.9058,0.0942,Very High,PSO-Optimized ANN
+Tarn Taran,2030,99.9204,0.0796,Very High,PSO-Optimized ANN

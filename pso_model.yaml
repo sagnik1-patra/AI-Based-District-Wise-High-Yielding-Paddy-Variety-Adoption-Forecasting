@@ -1,0 +1,91 @@
+project_name: AI-Based District-Wise High-Yielding Paddy Variety Adoption Forecasting
+model_type: Particle Swarm Optimization Optimized ANN
+optimization_algorithm: Particle Swarm Optimization
+problem_type: Regression and Time Series Forecasting
+dataset:
+  filename: PercentageofAreaUnderHYVofPaddytoTotalCropped.csv
+  start_year: 1976
+  end_year: 2022
+  district_count: 22
+  usable_samples: 672
+pso_configuration:
+  number_of_particles: 10
+  number_of_iterations: 9
+  dimensions: 7
+  inertia_max: 0.9
+  inertia_min: 0.4
+  cognitive_coefficient: 1.5
+  social_coefficient: 1.5
+  search_epochs: 60
+  fitness_function: Validation RMSE
+  fitness_evaluations: 90
+  global_best_fitness: 4.449535992351214
+  global_best_position:
+  - 74.82498630649275
+  - 86.38082754399295
+  - 22.984619197992288
+  - -2.8065376249334872
+  - 0.2491235008108708
+  - 1.8446895418406963
+  - -2.5971762166646055
+best_hyperparameters:
+  neurons_1: 75
+  neurons_2: 86
+  neurons_3: 23
+  learning_rate: 0.0015612137769623804
+  dropout_rate: 0.2491235008108708
+  batch_size: 32
+  l2_regularization: 0.0025282719321870505
+training:
+  maximum_epochs: 300
+  actual_epochs: 28
+  optimizer: Adam
+  loss: MSE with L2 regularization
+  random_seed: 42
+data_split:
+  training_end_year: 2014
+  validation_start_year: 2015
+  validation_end_year: 2018
+  testing_start_year: 2019
+  testing_end_year: 2022
+  training_samples: 496
+  validation_samples: 88
+  testing_samples: 88
+features:
+- District
+- Year
+- Lag_1
+- Lag_2
+- Lag_3
+- Rolling_Mean_3
+- Rolling_Std_3
+- Previous_Growth
+forecasting:
+  start_year: 2023
+  end_year: 2030
+  method: Recursive Forecasting
+evaluation:
+  training:
+    MAE: 3.348515855112383
+    MSE: 33.24575293731697
+    RMSE: 5.765913018535484
+    R2_Score: -0.15171081871486392
+    Accuracy: 86.49193548387096
+  validation:
+    MAE: 1.0463871210271662
+    MSE: 19.798370547228902
+    RMSE: 4.449535992351214
+    R2_Score: 0.00039189787148230515
+    Accuracy: 98.86363636363636
+  testing:
+    MAE: 1.4167977246371182
+    MSE: 41.82301101162805
+    RMSE: 6.467071285491451
+    R2_Score: -0.027803720769645324
+    Accuracy: 97.72727272727273
+  persistence_baseline:
+    MAE: 0.5568181818181818
+    MSE: 20.170454545454547
+    RMSE: 4.49115291940216
+    R2_Score: 0.5043095241117557
+    Accuracy: 98.86363636363636

@@ -1,0 +1,23 @@
+District,Year,Predicted_HYV_Percentage,Adoption_Gap,Adoption_Category,Model
+SBS Nagar,2030,99.8982,0.1018,Very High,PSO-Optimized ANN
+Sangrur,2030,99.904,0.096,Very High,PSO-Optimized ANN
+Ferozepur,2030,99.9052,0.0948,Very High,PSO-Optimized ANN
+Pathankot,2030,99.9058,0.0942,Very High,PSO-Optimized ANN
+Fazilka,2030,99.9061,0.0939,Very High,PSO-Optimized ANN
+Barnala,2030,99.9062,0.0938,Very High,PSO-Optimized ANN
+SAS Nagar,2030,99.907,0.093,Very High,PSO-Optimized ANN
+Hoshiarpur,2030,99.9077,0.0923,Very High,PSO-Optimized ANN
+Jalandhar,2030,99.9193,0.0807,Very High,PSO-Optimized ANN
+Tarn Taran,2030,99.9204,0.0796,Very High,PSO-Optimized ANN
+Moga,2030,99.9233,0.0767,Very High,PSO-Optimized ANN
+Amritsar,2030,99.9267,0.0733,Very High,PSO-Optimized ANN
+Rupnagar,2030,99.9269,0.0731,Very High,PSO-Optimized ANN
+Bathinda,2030,99.9276,0.0724,Very High,PSO-Optimized ANN
+Gurdaspur,2030,99.928,0.072,Very High,PSO-Optimized ANN
+Mansa,2030,99.9294,0.0706,Very High,PSO-Optimized ANN
+Ludhiana,2030,99.932,0.068,Very High,PSO-Optimized ANN
+Patiala,2030,99.9327,0.0673,Very High,PSO-Optimized ANN
+Fatehgarh Sahib,2030,99.933,0.067,Very High,PSO-Optimized ANN
+Sri Muktsar Sahib,2030,99.9348,0.0652,Very High,PSO-Optimized ANN
+Faridkot,2030,99.9414,0.0586,Very High,PSO-Optimized ANN
+Kapurthala,2030,99.9429,0.0571,Very High,PSO-Optimized ANN
